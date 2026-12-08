@@ -1,0 +1,1 @@
+function init(){try{$('.ui.embed').embed();}catch(e){}}

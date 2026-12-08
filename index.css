@@ -1,0 +1,27 @@
+#content {
+    font-family: Arsenal, sans-serif;
+    line-height: 165%;
+    font-size: 18px;
+
+}
+H1{
+ font-family: 'Arsenal', sans-serif;
+}
+H2{
+ font-family: 'Arsenal', sans-serif;
+}
+H3{
+ font-family: 'Arsenal', sans-serif;
+}
+H4{
+ font-family: 'Arsenal', sans-serif;
+}
+H5{
+ font-family: 'Arsenal', sans-serif;
+}
+blockquote {
+    border-left: 4px solid LightSteelBlue;
+    line-height: 1.5;
+    padding: 0em 1em;
+    margin: 1em 0em 2em;
+}
